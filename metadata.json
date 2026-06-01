@@ -1,0 +1,6 @@
+{
+  "name": "BMW Highway Rush",
+  "description": "An ultra-realistic 3D highway driving simulator featuring the BMW M5 Competition with dynamic weather, traffic, and high-fidelity physics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
